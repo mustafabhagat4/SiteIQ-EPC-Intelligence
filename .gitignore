@@ -1,0 +1,32 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Node and generated builds
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Local runtime state
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+**/data/uploads/*
+!**/data/uploads/.gitkeep
+**/data/vector_store/**
+
+# Local files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
